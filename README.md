@@ -2,8 +2,6 @@
 
 **Migration de serveur de fichiers — suite [Établi](https://github.com/maxb1906/etabli) (intervention).**
 
-Nom provisoire (autres propositions : Diable, Charrette). Cadrage : `docs/cadrages/brouette.md` de l'espace des pistes.
-
 | Étape | Commande | Écrit ? |
 |---|---|---|
 | Inventaire de la source (volumétrie, ACL à risque, SID orphelins, chemins > 260, noms réservés, partages ouverts à Tout le monde) | `brouette inventaire \\SRV-OLD` | non |
